@@ -1,0 +1,74 @@
+## Instantiation
+
+```ts
+new Nativetable(id: number, options?: {
+    sources?: Object[] = []
+    columns?: string[] = []
+    pagination?: {
+        maxLength?: number = -1
+    } = {}
+} = {})
+```
+
+To init a Nativetable object only `id` argument is required.
+
+In `options` argument,
+
+- `sources` is a list of objects user want to display in a table.
+- `columns` is a list of key user want to display.
+When this argument is used, only key in `columns` are displaying.
+- `pagination.maxLength` is the maximum number of items shown in one page.
+
+## Atribute
+
+### sources
+
+```js
+nt.sources: Object[]
+```
+
+The sources of the created table
+
+### paginated
+
+```ts
+nt.paginated: Object[][]
+```
+It is a read only atribute.
+
+The paginated sources.
+If `options.pagination.maxLength` is not used
+the default value of `nt.paginated` is `nt.sources`.
+
+### columns
+
+```ts
+nt.columns: string[]
+```
+
+The list of keys to use as columns
+Only this keys are displaying event if others are available in `nt.sources`.
+
+**It is mandatory to display at least on column.**
+When `nt.columns = []` is used,
+Nativetable show all keys available in `nt.sources` as default.
+
+## Methods
+
+### draw
+
+```ts
+nt.draw(): void
+```
+
+This method draw the table in the DOM.
+
+### reload
+
+```ts
+nt.reload(rows?: Object[]): void
+```
+
+Force the reloading of pagination and redraw the table.
+If data (`rows`) is passed in argument,
+`rows` is passed to `nt.sources` before the reloading.
