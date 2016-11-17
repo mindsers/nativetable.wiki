@@ -4,8 +4,8 @@ Nativetable is a simple native es6 module to create and work with dynamics HTML 
 
 # Documentation
 
-- [Installation guide](install)
-- [Getting started](quickstart)
+- [Installation guide](installation-guide)
+- [Getting started](getting-stated)
 - [API](api)
 
 ## License
