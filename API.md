@@ -18,15 +18,15 @@ To init a Nativetable object only `id` argument is required.
 
 In `options` argument,
 
-- `sources` is a list of objects user want to display in a table.
-- `columns` is a list of key user want to display.
+- `sources` is a list of objects the user wants to display in a table.
+- `columns` is a list of key the user wants to display.
 When this argument is used, only key in `columns` are displaying.
 - `filters` is an object which exposes filtering conditions.
 - `pagination.maxLength` is the maximum number of items shown in one page.
 
 ### Filtering with options.filters
 
-`options.filters` can contain two keys: `$and` and `$or` where are grouping conditions. 
+`options.filters` can contain two keys: `$and` and `$or` where conditions are grouped. 
 
 In the `$and` key, the logical operator used between each condition is `AND`. Similarly, in the `$or` key, the logical operator used between each condition is `OR`. 
 
@@ -75,7 +75,7 @@ nt.columns: string[]
 ```
 
 The list of keys to use as columns
-Only this keys are displaying event if others are available in `nt.sources`.
+Only these keys are displaying event if others are available in `nt.sources`.
 
 **It is mandatory to display at least on column.**
 When `nt.columns = []` is used,
