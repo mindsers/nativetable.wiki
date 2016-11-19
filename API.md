@@ -21,6 +21,7 @@ In `options` argument,
 - `sources` is a list of objects user want to display in a table.
 - `columns` is a list of key user want to display.
 When this argument is used, only key in `columns` are displaying.
+- `filters` is an object which exposes filtering conditions.
 - `pagination.maxLength` is the maximum number of items shown in one page.
 
 ## Atribute
