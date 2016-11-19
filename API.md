@@ -24,6 +24,16 @@ When this argument is used, only key in `columns` are displaying.
 - `filters` is an object which exposes filtering conditions.
 - `pagination.maxLength` is the maximum number of items shown in one page.
 
+### Filtering with options.filters
+
+`options.filters` can contain two keys: `$and` and `$or` where are grouping conditions. 
+
+In the `$and` key, the logical operator used between each condition is `AND`. Similarly, in the `$or` key, the logical operator used between each condition is `OR`. 
+
+Between `$and` and `$or`, the logical operator user is `AND`.
+
+Between each value of one condition, the logical operator user is `OR`.
+
 ## Atribute
 
 ### sources
