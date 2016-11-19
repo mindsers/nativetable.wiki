@@ -34,7 +34,7 @@ nt.sources: Object[]
 
 The sources of the created table
 
-### sources
+### filtered
 
 ```js
 nt.filtered: Object[]
