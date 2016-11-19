@@ -34,6 +34,8 @@ Between `$and` and `$or`, the logical operator user is `AND`.
 
 Between each value of one condition, the logical operator user is `OR`.
 
+The keys of `$and` and `$or` object must be the same keys that you want to filter in `options.sources`. The value for each key must be an `array` of wanted value or a closure that returns a `boolean` and take in parameters the value of the key you want to test in each object of `options.sources`.
+
 ## Atribute
 
 ### sources
