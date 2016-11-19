@@ -7,7 +7,7 @@ new Nativetable(id: number, options?: {
     filters?: {
        $and?: Object = {},
        $or?: Object = {}
-    },
+    } = {},
     pagination?: {
         maxLength?: number = -1
     } = {}
@@ -32,6 +32,17 @@ nt.sources: Object[]
 ```
 
 The sources of the created table
+
+### sources
+
+```js
+nt.filtered: Object[]
+```
+It is a read only atribute.
+
+The filtered sources.
+If `options.filters` is not used
+the default value of `nt.filtered` is `nt.sources`.
 
 ### paginated
 
