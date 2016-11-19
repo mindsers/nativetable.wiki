@@ -22,3 +22,5 @@ let nt= new Nativetable('tableid', {
     }
 });
 ```
+
+For more init options, take a look at the [API](api)
