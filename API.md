@@ -2,8 +2,12 @@
 
 ```ts
 new Nativetable(id: number, options?: {
-    sources?: Object[] = []
-    columns?: string[] = []
+    sources?: Object[] = [],
+    columns?: string[] = [],
+    filters?: {
+       $and?: Object = {},
+       $or?: Object = {}
+    },
     pagination?: {
         maxLength?: number = -1
     } = {}
