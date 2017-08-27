@@ -4,6 +4,10 @@ Nativetable use CSS classes to let you design your table as you want. All CSS se
 
 - `.nt-table` for selecting the generated table
 - `.nt-head` for selecting the table's head
+- `.nt-icon` for selecting all icon used by Nativetable
+- `.nt-icon-sort-none` for selecting sorting icon with status none
+- `.nt-icon-sort-asc` for selecting sorting icon with status asc (ascendant)
+- `.nt-icon-sort-desc` for selecting sorting icon with status desc (descendant)
 - `.nt-body` for selecting the table's body
 - `.nt-row` for selecting the table's rows (they are inside `.nt-body`)
 - `.nt-pagination` for selecting pagination block
